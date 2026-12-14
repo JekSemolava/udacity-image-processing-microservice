@@ -100,15 +100,17 @@ function isPrivateIPv4(ip) {
 		     },
 
 	    headers: {
-	        'User-Agent': 'UdacityImageFilterLab/1.0 (educational image processing)'
+	        'User-Agent': 'UdacityImageFilterLab/1.0 (educational image processing)',
+		'Accept': '*/*'
 	    }
 	}, (response) => {
-	            if (response.statusCode !== 200) {
-	                response.resume();
-	                return reject(
-	                    new Error(`Image download failed: HTTP ${response.statusCode}`)
-	                );
-	            }
+		if (response.statusCode !== 200) {
+			response.resume();
+
+			return reject(
+				new Error(`Image download failed: HTTP ${response.statusCode}`)
+			);
+		}
 
 		const MAX_IMAGE_SIZE = 10 * 1024 * 1024;
 		const chunks = [];
