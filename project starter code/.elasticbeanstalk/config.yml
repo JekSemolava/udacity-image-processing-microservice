@@ -1,0 +1,18 @@
+branch-defaults:
+  default:
+    environment: udacity-image-filter-env
+    group_suffix: null
+global:
+  application_name: udacity-image-filter
+  branch: null
+  default_ec2_keyname: null
+  default_platform: Node.js 22 running on 64bit Amazon Linux 2023
+  default_region: us-east-1
+  include_git_submodules: true
+  instance_profile: null
+  platform_name: null
+  platform_version: null
+  profile: default
+  repository: null
+  sc: null
+  workspace_type: Application
